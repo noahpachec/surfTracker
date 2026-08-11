@@ -24,23 +24,6 @@ I built this project to learn how a React frontend communicates with an Express 
 - Express
 - JSON file storage
 
-## Project structure
-
-```text
-fullStackSurfTracker/
-â”œâ”€â”€ frontend/        React and Vite user interface
-â”‚   â””â”€â”€ src/
-â”‚       â”œâ”€â”€ App.jsx
-â”‚       â”œâ”€â”€ App.css
-â”‚       â””â”€â”€ index.css
-â””â”€â”€ server/          Express API and local data
-    â”œâ”€â”€ routes/
-    â”‚   â””â”€â”€ sessions.js
-    â”œâ”€â”€ data/
-    â”‚   â””â”€â”€ sessions.json
-    â””â”€â”€ server.js
-```
-
 An earlier plain HTML, CSS, and JavaScript prototype is also included in the `client` directory.
 
 ## Run locally
